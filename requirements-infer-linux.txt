@@ -1,0 +1,9 @@
+# For scripts/infer_damage_wsl.py inside Ubuntu/WSL2. Do not install into the Windows .venv.
+numpy>=2.0
+onnxruntime>=1.20
+opencv-python-headless>=4.10
+
+# Optional, only for --engine ultralytics. Install the CPU build of torch first;
+# the default Linux build also downloads several GB of GPU files.
+#   ~/astu-infer-venv/bin/pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+#   ~/astu-infer-venv/bin/pip install ultralytics

@@ -1,0 +1,58 @@
+# --- Data: ignore everything in data/ except its documentation ---
+/data/*
+!/data/README.md
+/data/raw/
+/data/extracted/
+/data/processed/
+
+# Datasets and archives dropped elsewhere in the project
+Crack_Hole_Normal_Dataset/
+lifa-entete-det-obb/
+311_service_requests_*.csv
+location_aware_gis_leakage_dataset*.csv
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# Triage output and campus photos, wherever they are saved (they can show people and places)
+triage_log*.csv*
+review_queue.csv
+sheet_*.jpg
+/astu_photos/
+/photos/
+*.tmp
+
+# Large spreadsheets / tables
+*.xlsx
+*.xls
+*.parquet
+
+# --- Model weights and training output ---
+*.pt
+*.pth
+*.onnx
+*.safetensors
+/runs/
+/wandb/
+
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+kaggle.json
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
