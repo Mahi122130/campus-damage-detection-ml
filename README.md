@@ -5,6 +5,8 @@ Finds **cracks** and **holes** in photos of campus buildings and puts them in or
 > **This model does not decide anything. A person must review every photo.**
 > It is a v1 baseline that misses a lot: at the default `--conf 0.25` it finds only about 17% of labelled damage. "No detection" does **not** mean "no damage", so every result says `needs_human_review: true`. It has not been tested on ASTU photos yet.
 
+**New here?** [docs/PROJECT_GUIDE.md](docs/PROJECT_GUIDE.md) explains the requirements and every step, from raw data to results.
+
 ## Setup (Windows, Python 3.12)
 
 ```powershell
